@@ -4,7 +4,7 @@ let firstCategory = {
   "result": [
     {
       "id": "1005000",
-      "name": "家居",
+      "name": "居家",
       "picture": "http://yjy-xiaotuxian-dev.oss-cn-beijing.aliyuncs.com/picture/2021-05-06/201516e3-25d0-48f5-bcee-7f0cafb14176.png",
       "children": [
         {

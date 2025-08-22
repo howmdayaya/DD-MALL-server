@@ -1,17 +1,14 @@
 import express from 'express';
 const router = express.Router();
 
-import {bannerRouter,firstCategoryRouter,hotRouter,newRouter,brandRouter,goodsRouter} from './modules/home/homeAPI.js';
+// 导入业务模块路由
+import homeRouter from './modules/home/index.js';
+import categoryRouter from './modules/category/category.js';
 
 
-
-router.use('/home/banner', bannerRouter);
-router.use('/home/category/head', firstCategoryRouter);
-
-router.use('/home/hot', hotRouter);
-router.use('/home/new', newRouter);
-router.use('/home/brand', brandRouter);
-router.use('/home/goods', goodsRouter);
+// 挂载业务模块路由（自动包含所有子路由）
+router.use('/home', homeRouter);
+router.use('/category', categoryRouter);
 
 
 export default router;

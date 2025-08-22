@@ -299,3 +299,4 @@ let categoryData = {
         ]
     }
 }
+export default categoryData;
